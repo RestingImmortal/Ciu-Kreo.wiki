@@ -1,5 +1,7 @@
 Ciu Kreo uses a method of supporting plugins that tries to limit any potential errors or conflicts.  
 
+Below is an example of the data that can be used to make a support plugin. Note that one or more additional systems may be created by a plugin.
+
 .events.txt
 ----
 event `show deprecated`
