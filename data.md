@@ -1,1 +1,9 @@
-Data folder
+[events](https://github.com/RestingImmortal/Ciu-Kreo/wiki/events)
+[government](https://github.com/RestingImmortal/Ciu-Kreo/wiki/government)
+[map](https://github.com/RestingImmortal/Ciu-Kreo/wiki/map)
+[missions](https://github.com/RestingImmortal/Ciu-Kreo/wiki/missions)
+[outfits](https://github.com/RestingImmortal/Ciu-Kreo/wiki/outfits)
+[outfitters](https://github.com/RestingImmortal/Ciu-Kreo/wiki/outfitters)
+[ships](https://github.com/RestingImmortal/Ciu-Kreo/wiki/ships)
+[shipyards](https://github.com/RestingImmortal/Ciu-Kreo/wiki/shipyards)
+[stars](https://github.com/RestingImmortal/Ciu-Kreo/wiki/stars)
